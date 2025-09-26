@@ -8,7 +8,9 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test --watch=false",
     "test-coverage": "ng test --code-coverage --watch=false",
-    "clean": "rm -rf node_modules && rm -rf .angular && rm -rf dist && rm -rf coverage"
+    "clean": "rm -rf node_modules && rm -rf .angular && rm -rf dist && rm -rf coverage",
+    "playwright:report": "npx playwright show-report test-results/playwright-report",
+    "e2e:dev": "cross-env ENV=dev playwright test"
   },
   "private": true,
   "dependencies": {
@@ -27,8 +29,11 @@
     "chartjs": "^0.3.24",
     "datatables.net": "^2.0.3",
     "datatables.net-dt": "^2.0.3",
+    "ini": "^5.0.0",
     "jquery": "^3.6.0",
     "karma-spec-reporter": "^0.0.36",
+    "pino": "^9.11.0",
+    "pino-pretty": "^13.1.1",
     "rxjs": "~7.5.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.14.7"
@@ -37,9 +42,12 @@
     "@angular-devkit/build-angular": "^18.1.1",
     "@angular/cli": "~18.1.1",
     "@angular/compiler-cli": "^18.1.1",
+    "@playwright/test": "^1.55.1",
     "@types/ansi-html": "^0.0.0",
+    "@types/ini": "^4.1.1",
     "@types/jasmine": "~4.0.0",
     "@types/jquery": "^3.5.9",
+    "cross-env": "^10.0.0",
     "jasmine-core": "^5.2.0",
     "karma": "^6.4.3",
     "karma-chrome-launcher": "~3.1.0",

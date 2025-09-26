@@ -43,3 +43,4 @@ Thumbs.db
 
 # Temporary Screenshots
 /utils/screenshot-generator/data/*.png
+test-results
